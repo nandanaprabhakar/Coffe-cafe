@@ -1,0 +1,240 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: blanchedalmond;
+}
+header{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(39, 4, 4);
+    color:blanchedalmond;
+}
+header h1{
+    text-align: center;
+    padding-top: 10px;
+}
+
+#banner {
+    height: 600px;
+    width: 100%;
+    background-image: url(https://wallpapers.com/images/hd/bag-and-cup-of-coffee-01pjkia0sox3a71m.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+}
+
+.row{
+    width: 80%;
+    height: 500px;
+    background-color: rgb(39, 4, 4);
+    border-radius: 30px;
+    margin: 60px 150px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.col{
+    width: 250px;
+    height: 350px;
+    background-color: bisque;
+    margin: 20px;
+    border-radius: 30px;
+}
+.col img{
+     width: 90%;
+     height: 200px;
+     border-radius: 30px;
+     padding: 13px;
+}
+.col button{
+    background-color: rgb(49,8,8);
+    color: blanchedalmond; 
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 10px 85px;
+}
+button:hover{
+    background-color: blanchedalmond;
+    color: rgb(49,6,6);
+}
+/* section h2 for style <h2> that are inside <section> element */
+section h2{
+    text-align: center;
+}
+.clss{
+    width: 100%;
+    height: 500px;
+    /* background-color: rgb(255, 235, 219); */
+    background-image: url('https://freepngimg.com/save/10742-coffee-beans-png-picture/979x500');
+    background-position: center;
+    /* border-radius: 30px;
+    margin: 60px 160px; */
+    display:flex;
+    align-items: center;
+    justify-content: center;/*center items horizontally withim a container */
+}
+.cl{
+    width: 180px;
+    height: 135px;
+    background-color: rgb(47, 4, 4);
+    border: 1px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    /* padding-bottom: 30px; */
+    font-family:Arial, Helvetica, sans-serif;
+}
+.cl button{
+    background-color: rgb(199, 184, 95);
+    color: rgb(49,3,3);
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 30px;
+}
+button:hover{
+    background-color: rgb(49,3,3);
+    color: blanchedalmond;
+}
+.cs{
+    width: 450px;
+    height: 300px;
+    background-color:bisque;
+    color: rgb(49, 3, 3);
+    border-radius: 10px;
+    padding: 50px 25px 30px;
+    margin: 60px;
+    font-style: italic;
+}
+ #i{ /*to style one element */
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+}
+section p{
+    padding-top: 10px;
+}
+.pp{
+    width: 100%;
+    height: 400px;
+    background-color: rgb(63, 7, 7);
+    justify-content: center;/*from left border */
+    display: flex;
+    padding: 100px 30px 0;
+    /* align-items: center; */
+}
+.image img{
+    height: 200px;
+    width: 200px;
+    padding-left: 0px;
+    padding-top: 55px;
+    border-radius: 10px;
+    /* align-items: center;  */
+    margin-right: 30px;
+}
+.ppp{
+    color: rgb(213, 181, 101);
+    font-family: "Playwrite AU NSW", cursive;
+    font-size: x-large;
+    margin-right: 30px;
+    padding-top: 39px;
+}
+.ii{
+    color: rgb(255, 255, 255);
+    padding-top: 35px;
+    margin-bottom: 30px;
+}
+.ii p{
+    margin-bottom: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ii button{
+    background-color: rgb(213, 181, 101);
+    color: rgb(63, 7, 7);
+    padding: 10px 10px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+button:hover{
+    background-color: rgb(49,3,3);
+    color: blanchedalmond;
+}
+.imgg{
+    width: 100%;
+    height: 200px;
+    background-image: url('https://img.freepik.com/free-psd/coffee-beans-pattern-design_23-2151704747.jpg?semt=ais_hybrid&w=740&q=80');
+    background-position: bottom;
+}
+footer{
+    width: 100%;
+    height: 500px;
+    background-color: rgb(63, 7, 7);
+}
+.rows{
+    width: 80%;
+    height: 500px;
+    background-color: rgb(63, 7, 7);
+    border-radius: 30px;
+    /* margin: 60px 150px; */
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.cols{
+    width: 250px;
+    height: 350px;
+    background-color: rgb(63, 7, 7);
+    margin: 20px;
+    border-radius: 30px;
+}    
+.cols img{
+    height: 100px;
+    padding-left: 40px;
+}
+#h{
+    color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cols h4{
+    color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 30px;
+}
+#hh{
+    color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cols h4{
+    color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+    /* padding-left: 5px; */
+    padding-top: 30px;
+}
+#hhh{
+    color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cols p{
+    font-size:small;
+    color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.fa-brands{
+    padding: 50px 8px;
+}
+.cols form{
+    display: flex;
+    border: 1px solid #fff;
+    margin-top: 10px;
+}
+.cols input{
+    flex: 1;
+    padding: 10px 15px;
+    background-color: transparent;
+    color: #fff;
+}
+
